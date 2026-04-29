@@ -1,8 +1,8 @@
 import config from '../config.json';
 import mysql from 'mysql2/promise';
 import { Sequelize } from 'sequelize';
-import accountModel from '../accounts/account.model.js';
-import refreshTokenModel from '../accounts/refresh-token.model.js';
+import accountModel from '../accounts/account.model';
+import refreshTokenModel from '../accounts/refresh-token.model';
 
 const db: any = {};
 export default db;
